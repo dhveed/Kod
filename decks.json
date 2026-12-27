@@ -1,0 +1,73 @@
+[
+  {
+    "id": "isolde",
+    "name": "Isolde Tarn",
+    "hero": "h-isolde",
+    "gear": [
+      "w-flail",
+      "e-hood",
+      "e-coat",
+      "e-gloves",
+      "e-boots"
+    ],
+    "main": {
+      "spark-lash-1": 2,
+      "spark-lash-2": 2,
+      "spark-lash-3": 2,
+      "moth-dive-1": 2,
+      "moth-dive-3": 2,
+      "swing-the-lantern-1": 2,
+      "swing-the-lantern-2": 2,
+      "swing-the-lantern-3": 2,
+      "catch-and-carry-1": 2,
+      "catch-and-carry-3": 2,
+      "pierlight-rush-1": 2,
+      "pierlight-rush-2": 2,
+      "last-light-standing-1": 2,
+      "last-light-standing-2": 1,
+      "last-light-standing-3": 1,
+      "backdraft-1": 2,
+      "backdraft-2": 2,
+      "trim-the-wick-1": 2,
+      "trim-the-wick-3": 2,
+      "snuffed-out-1": 2,
+      "snuffed-out-3": 1,
+      "flash-powder-3": 1
+    }
+  },
+  {
+    "id": "gorrum",
+    "name": "Gorrum Vask",
+    "hero": "h-gorrum",
+    "gear": [
+      "w-maul",
+      "e-visor",
+      "e-plate",
+      "e-gaunt",
+      "e-greaves"
+    ],
+    "main": {
+      "foundry-blow-1": 2,
+      "foundry-blow-2": 2,
+      "foundry-blow-3": 2,
+      "toll-the-great-bell-1": 2,
+      "toll-the-great-bell-3": 2,
+      "cold-shut-1": 2,
+      "cold-shut-3": 2,
+      "crack-the-mould-1": 2,
+      "crack-the-mould-3": 2,
+      "ringing-threat-1": 2,
+      "ringing-threat-2": 1,
+      "ringing-threat-3": 2,
+      "bell-rope-swing-1": 2,
+      "bell-rope-swing-2": 1,
+      "bell-rope-swing-3": 2,
+      "white-heat-1": 2,
+      "white-heat-3": 2,
+      "follow-through-1": 2,
+      "brace-the-frame-1": 2,
+      "brace-the-frame-3": 2,
+      "dampen-3": 2
+    }
+  }
+]
